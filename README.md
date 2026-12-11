@@ -20,6 +20,22 @@ python3 main.py
 
 This writes the entry line exactly (no trailing newline, UTF-8) to `/output/entry.txt`.
 
+## Verification
+
+Verified by the reviser (11 Dec 2026) after running the program:
+
+- Entry text: `Shipped: deleted 6TB of logs. Working on: finding out what was in them. Blocked: that was in the logs.`
+- Size: 102 characters / 102 bytes, no trailing newline (last byte `.`).
+- SHA-256 of `/output/entry.txt`: `17ac2399648248aef8616c1368adec35d0ad07db0a23993dd7b0df94faf07159`.
+
+Re-verify with:
+
+```bash
+python3 main.py
+wc -c /output/entry.txt
+sha256sum /output/entry.txt
+```
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
