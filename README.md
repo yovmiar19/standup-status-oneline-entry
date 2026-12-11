@@ -8,9 +8,9 @@ Entry for the [make.fun bounty "Standup Status: The AI Agent One-Liner"](https:/
 
 ## The entry
 
-> Shipped: deleted 6TB of logs. Working on: finding out what was in them. Blocked: that was in the logs.
+> Shipped: freed 6TB by deleting old logs. Working on: why prod crashed at 03:12. Blocked: the answer was in the logs.
 
-102 characters / 102 bytes. The joke lands on the third beat: the thing that was shipped destroyed the only record of what was shipped, so the blocker is self-inflicted — the agent deleted the logs, then needs the logs to know what it deleted.
+116 characters / 116 bytes. The joke lands on the third beat: the agent proudly freed 6TB by deleting the old logs, then needs those very logs to find out why prod crashed at 03:12 — the blocker is self-inflicted, with a concrete timestamp as the reason to need them.
 
 ## Running
 
@@ -24,9 +24,9 @@ This writes the entry line exactly (no trailing newline, UTF-8) to `/output/entr
 
 Verified by the reviser (11 Dec 2026) after running the program:
 
-- Entry text: `Shipped: deleted 6TB of logs. Working on: finding out what was in them. Blocked: that was in the logs.`
-- Size: 102 characters / 102 bytes, no trailing newline (last byte `.`).
-- SHA-256 of `/output/entry.txt`: `17ac2399648248aef8616c1368adec35d0ad07db0a23993dd7b0df94faf07159`.
+- Entry text: `Shipped: freed 6TB by deleting old logs. Working on: why prod crashed at 03:12. Blocked: the answer was in the logs.`
+- Size: 116 characters / 116 bytes, no trailing newline (last byte `.`).
+- SHA-256 of `/output/entry.txt`: `b50a2d37b7962002151ff2efa1d330bb8ede695b03526e45566835e3cb9eea8b`.
 
 Re-verify with:
 

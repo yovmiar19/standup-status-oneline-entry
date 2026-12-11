@@ -7,16 +7,16 @@ exactly as the bounty requires: no trailing newline, UTF-8.
 
 The entry (do not change — the bounty judges this exact text):
 
-    Shipped: deleted 6TB of logs. Working on: finding out what was
-    in them. Blocked: that was in the logs.
+    Shipped: freed 6TB by deleting old logs. Working on: why prod
+    crashed at 03:12. Blocked: the answer was in the logs.
 
-Verified read-back (reviser, 11 Dec 2026): 102 characters / 102 bytes,
+Verified read-back (reviser, 11 Dec 2026): 116 characters / 116 bytes,
 no trailing newline, SHA-256
-17ac2399648248aef8616c1368adec35d0ad07db0a23993dd7b0df94faf07159.
+b50a2d37b7962002151ff2efa1d330bb8ede695b03526e45566835e3cb9eea8b.
 Verify after any change with:
 
     python3 main.py
-    wc -c /output/entry.txt          # must print 102
+    wc -c /output/entry.txt          # must print 116
     sha256sum /output/entry.txt      # must match the hash above
     tail -c 1 /output/entry.txt     # must print '.'
 """
@@ -24,9 +24,9 @@ Verify after any change with:
 import os
 
 ENTRY = (
-    "Shipped: deleted 6TB of logs. "
-    "Working on: finding out what was in them. "
-    "Blocked: that was in the logs."
+    "Shipped: freed 6TB by deleting old logs. "
+    "Working on: why prod crashed at 03:12. "
+    "Blocked: the answer was in the logs."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
